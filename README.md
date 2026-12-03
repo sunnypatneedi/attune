@@ -1,5 +1,7 @@
 # Attune: Adaptive Chat Framework
 
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+
 A modern, responsive chat framework with an intelligent conversational engine built using Next.js, Shadcn UI, RxJS, and SQLite (via sql.js). Attune demonstrates how to build adaptive UIs that react to real-time events and persist data locally.
 
 ![Attune Chat Interface](https://github.com/sunnypatneedi/attune/raw/main/public/screenshots/attune-interface.png)
